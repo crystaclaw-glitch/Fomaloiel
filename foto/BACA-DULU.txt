@@ -1,0 +1,2 @@
+Taruh 8 foto di folder ini dengan nama 1.jpg sampai 8.jpg
+Nama, password, isi surat, dan dialog diganti di index.html, cari "GANTI BAGIAN INI".
